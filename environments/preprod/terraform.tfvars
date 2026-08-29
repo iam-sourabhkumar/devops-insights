@@ -7,6 +7,10 @@ rgs = {
         name     = "rg-preprod01"
         location = "centralindia"
     }
+    rg3 = {
+        name     = "rg-preprod02"
+        location = "centralindia"
+    }
 }
 
 sas = {
